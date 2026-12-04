@@ -3,7 +3,7 @@
   "shares": 3.67904,
   "price": 54.12,
   "peak": 1002.6039740000001,
-  "tick": 578,
+  "tick": 579,
   "halted": false,
   "symbol": "SNY",
   "trades": [
@@ -202,10 +202,10 @@
       "equity": 998.2
     }
   ],
-  "last_step_at": "2026-12-04T11:44:46.665496+00:00",
+  "last_step_at": "2026-12-04T12:53:58.775408+00:00",
   "crypto": {
     "cash": 156.19261743856123,
-    "checked": "2026-12-04T11:44:46.665496+00:00",
+    "checked": "2026-12-04T12:53:58.775408+00:00",
     "entry_price": 66.72,
     "error": null,
     "halted": false,
@@ -214,55 +214,73 @@
     "last_trade_date": "2026-12-04",
     "market": [
       {
-        "change_24h": -2.34,
-        "price": 51169.87,
+        "change_24h": 1.24,
+        "price": 51933.71,
         "source": "Coinbase Exchange",
         "symbol": "BTC"
       },
       {
-        "change_24h": 3.21,
-        "price": 1567.92,
+        "change_24h": 4.79,
+        "price": 1578.64,
         "source": "Coinbase Exchange",
         "symbol": "ETH"
       },
       {
-        "change_24h": 4.79,
-        "price": 67.15,
+        "change_24h": 4.17,
+        "price": 65.89,
         "source": "Coinbase Exchange",
         "symbol": "SOL"
       },
       {
-        "change_24h": -5.82,
-        "price": 0.8184,
+        "change_24h": -3.67,
+        "price": 0.8247,
         "source": "Coinbase Exchange",
         "symbol": "XRP"
       },
       {
-        "change_24h": 1.43,
-        "price": 0.1383,
+        "change_24h": 3.65,
+        "price": 0.13983,
         "source": "Coinbase Exchange",
         "symbol": "ADA"
       },
       {
-        "change_24h": 1.63,
-        "price": 8.469,
+        "change_24h": 2.49,
+        "price": 8.526,
         "source": "Coinbase Exchange",
         "symbol": "LINK"
       },
       {
-        "change_24h": 1.42,
-        "price": 6.064,
+        "change_24h": 3.62,
+        "price": 6.124,
         "source": "Coinbase Exchange",
         "symbol": "AVAX"
       },
       {
-        "change_24h": 2.45,
-        "price": 0.0552,
+        "change_24h": 4.55,
+        "price": 0.05581,
         "source": "Coinbase Exchange",
         "symbol": "DOGE"
       }
     ],
     "news": [
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 09:31 UTC",
+        "score": 0,
+        "title": "Bitcoin droht Kurssturz unter 50.000 Dollar: Kryptowährung laut Experten durch KI \"existenziell bedroht\" - Manager Magazin",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPT0EtbFpSeDg1Q05hbGlfT0I5Q0hhX2ZpYUdxVG0xYUJ1SDlqb1V6VEpIOXRxdTYzb21kUmZoSU9aSUhfQ3JmRnJSZEJMWnkydjN1VDd1WmJMblI5NHlTenRVbnNhRE5qVFRCS1BLNnRlbEpHUDhQZ1VOS0hRV20xemtPZHNZQlIweXJxV3JvMlA2QXRXc1oyRXdHLUt5QXRMeERuYUFLYjNmcEVjTUhxdGR4TUtFcF9ZaUVTcjFrbWZKQURoWkYyX2xsTWVGSzlLTnlQY0MwUWFoZTJkSDRHZnZUM18yLXoyRTE1TngtTVV6UHhVT1NhVTExOGdJM2w3VlVTbDRoR3BqSlp3SzBMWjh3?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 11:15 UTC",
+        "score": -2,
+        "title": "Bitcoin-Kurs: Fällt Bitcoin unter 50.000 Dollar? – Krypto-Crash beschleunigt sich - WirtschaftsWoche",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZUFEYUd5WGh3V3BaWDhQLXJrUGJVQW13ZVhpcUhWZVZidnJTWHotMmw4NlN1cUljalJnM0pQcllNOEVhbzZzRWhWcGFDTGRjLXNRa3h1MGtTcklDZkZFQkVpZXRnME5kWWFHRVc1cC1Gd1QyN0xPS0NVZTUtbVlMS0Y2V01wYkVqNlZPcTdvOG12YzFZZ2h4RHpGOVppRlBiR081WEN4dU4zaGVMUGhhd0xaUnpvR2w4dkhqVXBMQ0VnSHZrXzIxWDVFR0JHQQ?oc=5"
+      },
       {
         "coins": [
           "BTC"
@@ -281,15 +299,6 @@
         "score": 0,
         "title": "XRP-Kurs fällt im Zuge der KI-Panik: “Quantenbedrohung ist real” - BTC-ECHO",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMi1EYlFiMDkxWGRoTUlMNTlLb2VLdnJ4MFJFb0pnSlFnN25QUV9JelRra1IzN2lJMzByQnB4Wm1LMEZPSWxSbURtZXA5aHJqUS1GODRJaDlyVHAyZXJySGt5YmZRbDg2Ri1UOVVrZFR0S0VrOWc3dW9sSy1iTGNzOV8wQXZ4SVppMFdFODJ5VmJTd0lKbmRxTFJkNE92VGQxbDAtdllPMWJPTmRVaVE?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 07:23 UTC",
-        "score": -2,
-        "title": "Bitcoin-Kurs: Fällt Bitcoin unter 50.000 Dollar? – Krypto-Crash beschleunigt sich - WirtschaftsWoche",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZUFEYUd5WGh3V3BaWDhQLXJrUGJVQW13ZVhpcUhWZVZidnJTWHotMmw4NlN1cUljalJnM0pQcllNOEVhbzZzRWhWcGFDTGRjLXNRa3h1MGtTcklDZkZFQkVpZXRnME5kWWFHRVc1cC1Gd1QyN0xPS0NVZTUtbVlMS0Y2V01wYkVqNlZPcTdvOG12YzFZZ2h4RHpGOVppRlBiR081WEN4dU4zaGVMUGhhd0xaUnpvR2w4dkhqVXBMQ0VnSHZrXzIxWDVFR0JHQQ?oc=5"
       },
       {
         "coins": [
@@ -331,10 +340,10 @@
         "coins": [
           "BTC"
         ],
-        "published": "04.12. 09:31 UTC",
+        "published": "04.12. 12:00 UTC",
         "score": 0,
-        "title": "Bitcoin droht Sturz unter 50.000 Dollar: Kryptowährung laut Experten durch KI \"existenziell bedroht\" - Manager Magazin",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPT0EtbFpSeDg1Q05hbGlfT0I5Q0hhX2ZpYUdxVG0xYUJ1SDlqb1V6VEpIOXRxdTYzb21kUmZoSU9aSUhfQ3JmRnJSZEJMWnkydjN1VDd1WmJMblI5NHlTenRVbnNhRE5qVFRCS1BLNnRlbEpHUDhQZ1VOS0hRV20xemtPZHNZQlIweXJxV3JvMlA2QXRXc1oyRXdHLUt5QXRMeERuYUFLYjNmcEVjTUhxdGR4TUtFcF9ZaUVTcjFrbWZKQURoWkYyX2xsTWVGSzlLTnlQY0MwUWFoZTJkSDRHZnZUM18yLXoyRTE1TngtTVV6UHhVT1NhVTExOGdJM2w3VlVTbDRoR3BqSlp3SzBMWjh3?oc=5"
+        "title": "Bitcoin weiter angeschlagen - Rutsch unter 50.000 Dollar droht - DIE ZEIT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGJTdmZpaWJRYlFhTXZZU1hNZ1pFS2Y0YjROZVdzWHVNVDV0VTBTT0VjTWl0TzREQk9LZ0FwTWhjMTJOZGx2c2VUZFEtUHR2Uy1FNmhxZ1UxMVV1YzF6U1BfRkh4OU9qRUo4d1Z3dVppZVZ6MFBhVDNMVXdKLS1aX3JQSFJUaVBZSGZDQTU4azVSLTlYdkt4WTN3?oc=5"
       },
       {
         "coins": [],
@@ -342,6 +351,25 @@
         "score": -2,
         "title": "Das Ende des Bitcoins? Darum crasht die wichtigste Kryptowährung - Spiegel",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWi1BX1pJU0I1RTBkcGtmZGs0QXRCT3hlZjI1emhoTExBMDNBWlNKcHhtaTdDazM1MDgtdmxNZHBaM1hVTTBiMDBHOG5DMGdRdXRqQ0I4dUdSdWUxOVZIQXkzdHMxYXo5M3ZWdU05SDI4XzhaOHYtQUNKU3drOEJZR3pBcC1zbXdQRk92VGpsaE5JZy1yTFFrZGxSZ21HVmt5NlhwSm55Y2lKX1E3NFRrWFNsWi1DT2k0QThRd3pTa3Y0WFhZem54LUNOX1Y3ekE1RTk2aldWZkE2RlZEeGc?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 02:42 UTC",
+        "score": 0,
+        "title": "Kryptomarkt: Bitcoin in der Abwärtsspirale – schwächster Monat seit 2022 - Handelsblatt",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ2xRU1pWQXZEeGRaSmFsRTRBNS1CWm5lYllxck9GbVRuM2lwdzNGR2l3dHJpSmNTYlhsa3ZMbEoycHBRZVJTSERHeGNZbW9IRktQYUNTeHprOXRTbFBhX2MxUHZ6REtZMXQ3MW85OUV1NkhSdXBqSFZxZDAydW1XRVBWQnI0WHd3eFFuOXRmMjdpTzRQRUw2UDNfTzc5bE11ZWNtaVVUbVM4N2xMclNvS3JjTk5nS1JhdkctekhjSk5sUlVicHpGUkdxNGlOWWZqUzNaejJNX1pZZktMOUV5MWxoNnU?oc=5"
+      },
+      {
+        "coins": [
+          "BTC",
+          "XRP"
+        ],
+        "published": "04.12. 11:43 UTC",
+        "score": 0,
+        "title": "Aktuelle Entwicklung: Bitcoin, Ripple & Co. am Freitagmittag am Kryptomarkt - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONDlMRHMwOGpVSE9QMW9WUF9YU29OQXFkN0hKWHZ4bTNzbW1yZk1yR3cwSmdRLUJCenpuazRUTGpIVXNxVy1SaVVyVnpvQW9ydVdVOENkNVJ1b1d2R2pQZnNyeFV5U01Rb2p3UkdVRmJBaW9CaUQxdlk0WlpveHRkWWpwc1BqSnBGZUNTTzk1dlpwMExpX0E?oc=5"
       },
       {
         "coins": [
@@ -358,37 +386,28 @@
         "coins": [
           "BTC"
         ],
-        "published": "04.12. 09:17 UTC",
+        "published": "04.12. 12:10 UTC",
         "score": 0,
-        "title": "Nicht betroffen, trotzdem abgestraft: Warum Bitcoin unter Anthropics Krypto-Studie leidet - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSE5TRUJmUEljWnRDYTFZWDVtbmQtaFE5UG5yUG94TUNlSjRRNlZMZVE0RzJsMUdIQWZQa2hydk1PbWNiNjlSTEJBVmM2aEFhcmVvUkJsVXdEemlRVkJBT29NWHdrXzk4RC1aWnNaeGEzZktVSFZQRlFmVVVFNEJwSUNYMUJKX2JuZWJLWUZMY0NscG1wbElwVGJBVkl1VkduN3RlVDBwZWxZbm80ZHRocXAyeFBXV3pjUFFKNVBmOFFkakN4ZlFXdHR0TUhjNnowVFlhc3lPeTI0b192QnVTd1VGZ1RTSGUxY3RYRk1tNDZqNC1ZQnVoaGZXeTFrckdmdXVaRg?oc=5"
+        "title": "Kurs gibt auch am Freitag nach – Bitcoin fällt unter die 51.000-Dollar-Marke - WirtschaftsWoche",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUUyM2pmTmpvQ25BWVlGY0pDd2dxUlNzbTh0VHRwQjNoRmQ5dEdqbGlQX3RrUGNsMGZteEI5YktBdW1nSFU2a1Jzd3JGNEtCbFozamV5THVjbGdlWUFpVGJYcS13Qm9DUnFqemV1R3NVTXd2Skh5OHZvSTJ0OFVpOGQ2b2NZNGdybWtSVU9iRjdDTGVScFpobkM0RktJYXIzWjFWdGpVYU9WZ25mczJIWHhyWVRaUQ?oc=5"
       },
       {
         "coins": [
           "BTC"
         ],
-        "published": "04.12. 07:43 UTC",
+        "published": "04.12. 11:54 UTC",
         "score": 0,
-        "title": "Renes Market Minutes - Bitcoin wertlos? Aktienmarkt stabil! - stock3",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlRScHN1Qmk4eUNJd1RYWnJ4YlZkWHI2d2JEODJJWGlHdVJfdU1sVFlsYkRPai1hMmhMM3JJckl2UDdUQklYN3E0WEFPVEhHZHJGU0ozdDdPblFSVm1sS25fUE1NMUxjQnFzTVJjempGSE0temQwVVd5c0c4eE1uV1lWT0c1a0dYLVJiMFB5MVFxZw?oc=5"
+        "title": "Krypto-Hammer aus Washington? Warum Bitcoin-Miner bald selbst zahlen müssen - BTC-ECHO",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmZCV2Z0UkE0NG9NN19WVi1mQjZDTzI1VXZQMzJBc1Zzb2dndkJSWWxjU2lXQ2J4cFZhQUU0NFpLVERsZlJ5TklJOTRpbGRMS0ZhSjdMdUotUEw2SlNBQVBmZHlKNm4yX3NadV9IMGJGLU5YTjRaN0o5OXlubElWVE1DYk5XRlNYVVUwQUppbm5TdEpNSGZIYkFrQU5pQ0NLamZV?oc=5"
       },
       {
         "coins": [
           "BTC"
         ],
-        "published": "04.12. 08:52 UTC",
+        "published": "04.12. 11:13 UTC",
         "score": 0,
-        "title": "KI-Angst: Bitcoin-Szene drängt auf Verschlüsselungs-Upgrade - Trending Topics",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LLU5VTGUxOXBUcjVEaHkyZDBSMmxRQ3BHNFdSREluOWZ2Q3M4LTFOa2VEaG4zdThvZXpTcEhWeFNEVGlRTWdFSVpsR2VaYzBFampHVVhQNUZpWnRwNGs3WklDZVdUMVQtdVViMDlSYmxrM0VBSGw0WDVCYkw?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 06:15 UTC",
-        "score": 0,
-        "title": "Bitcoin-Kurs aktuell: BTC weiter unter Druck – Kurs gibt auch am Freitag nach - WirtschaftsWoche",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMGlRcHJkaXBoX21iYk43MzRCNk1IV1prQXVUOWJUemh5MlFlbnhNSmQ4LWEyZjJTbElINTJGZkwwclJteVhVSS16aW11YWNWSTNmdlM1T0hpaEdleTNtbWNvVWVpcHQtaDBIWjZ5RlR4cm1GaVNrWHU1dmZyNWhjcVl6VF9oNDJ0QkpDUnpiUkxNRjBWeHBnTkdfN2EyWEJOZS1UZ0lQNXdsNXdEY0V3MFhTRmNmTFhGUGsxZGtYVlpZZw?oc=5"
+        "title": "Bitcoin fällt wegen Warnung von Tech-Konzernen auf Zwei-Jahres-Tief - tagesschau.de",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsZ3lCMm8zOXRCU2xKZXVidERteEZnaENuSzJodGgyTDdCLXdCUE9jLUxnVllRMHpoMHJaSXZKaFdWcU5xbUxaWTFBeUJPVjFjS09fNGpuaDZLUTZMWk0xb3FsOWNxSXRiTHRpTHRB?oc=5"
       },
       {
         "coins": [
@@ -403,10 +422,46 @@
         "coins": [
           "BTC"
         ],
+        "published": "04.12. 06:15 UTC",
+        "score": 0,
+        "title": "Bitcoin-Kurs aktuell: BTC weiter unter Druck – Kurs gibt auch am Freitag nach - WirtschaftsWoche",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMGlRcHJkaXBoX21iYk43MzRCNk1IV1prQXVUOWJUemh5MlFlbnhNSmQ4LWEyZjJTbElINTJGZkwwclJteVhVSS16aW11YWNWSTNmdlM1T0hpaEdleTNtbWNvVWVpcHQtaDBIWjZ5RlR4cm1GaVNrWHU1dmZyNWhjcVl6VF9oNDJ0QkpDUnpiUkxNRjBWeHBnTkdfN2EyWEJOZS1UZ0lQNXdsNXdEY0V3MFhTRmNmTFhGUGsxZGtYVlpZZw?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
         "published": "04.12. 06:31 UTC",
         "score": -2,
         "title": "Bitcoin-Crash wegen KI? Warum Binance-Gründer CZ Anleger beruhigt - BTC-ECHO",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0gwdjBZRUpLeXNZS01rdnFGN3dJVFd5N1dFemJTMk1KQkM4WElodGQ2cVVhSUFQX1lZWmNocTNJV2hyMzFybmhEMWxFd0JnOGY5QThHZWFyTnNmeWxMRDdabEJoV2I4SU5TQ3dUc0IyYTZ6d3Etc0VZOEpzaU5YUlJZM1g5VUliQkN2WDFWc245M0x6T1o5N1JOS1ZqeXU1?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 11:58 UTC",
+        "score": 0,
+        "title": "Bitcoin: KI-Warnung, OpenAI: Umsatz stagniert, SentinelOne: Rekord - Onvista",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGlyNjYzbFAzdkcyRkxyQzdWNkVpNzhyQkdKdkhmTHZ6NUxQZHZCVVluc0tDT19lZFhXV05UbnBQNEdtb2swbUYtTTJtN0JKRTUzWk95Y3Jvc2ptSUQ3MXpaa3RsM0Zpc25lY0lzOGE1MFZXNlNfcmtDcVdoRFV4RC1Za2JTNkxTaHA1Vm5JRGxxM0I4NWNYVDk1UC1PbVlOYVhkS1JvZ3c5X01NYXFQUzR1MDVLNWUwSTVGX1dn?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 11:55 UTC",
+        "score": -2,
+        "title": "Bitcoin (BTC) testet die Marke von 50.000 US-Dollar und steuert auf den neunten Wochenverlust zu, während sich der Ausverkauf bei KI-Aktien ausweitet - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdXJZOC1wMVlxZUVKYWxZZ3JDLUFsdS1HUzBqb09OSW5sYV8tSW5Ja2FVeWtlcDFZOVJsVFBLQW80MUFkY0p6WFk2b0RobU9QV3hncWd6ZjNTS0xMSlBDV0NhQ1lQT2dLUjVxR2tmWHoyenRJTTA1MUtTNC10V2JiLXFnTk1xMGlaR2llOWlFRlpRTHJvNlhpcE1KdVJKVmNhVEdXRG9QMXlLellMZXA4R3VhNW1GUFFqQ1pyVVpIU1FfN2UyWXFzT1Y0T0ozUmVXNVpra3NB?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 09:17 UTC",
+        "score": 0,
+        "title": "Nicht betroffen, trotzdem abgestraft: Warum Bitcoin unter Anthropics Krypto-Studie leidet - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSE5TRUJmUEljWnRDYTFZWDVtbmQtaFE5UG5yUG94TUNlSjRRNlZMZVE0RzJsMUdIQWZQa2hydk1PbWNiNjlSTEJBVmM2aEFhcmVvUkJsVXdEemlRVkJBT29NWHdrXzk4RC1aWnNaeGEzZktVSFZQRlFmVVVFNEJwSUNYMUJKX2JuZWJLWUZMY0NscG1wbElwVGJBVkl1VkduN3RlVDBwZWxZbm80ZHRocXAyeFBXV3pjUFFKNVBmOFFkakN4ZlFXdHR0TUhjNnowVFlhc3lPeTI0b192QnVTd1VGZ1RTSGUxY3RYRk1tNDZqNC1ZQnVoaGZXeTFrckdmdXVaRg?oc=5"
       },
       {
         "coins": [
@@ -416,6 +471,24 @@
         "score": 0,
         "title": "XRP nutzt weiterhin Schlüssel, die Quantencomputer knacken könnten: Müssen Sie sich Sorgen machen? - Yahoo Finanzen Deutschland",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeVdnMEVtdFpyX1ZwS0N1QTI2S2tMRVZSaUxXRHdScDdmVmlRWlhtbHhZWlFvZGxaZ0lVZnRUYmw5SVJFS0tpNllfN3NzMUx4d2tnS01fS3ZLQVpZQzRHejFTWnZ4NHVQQ0NfY3VxZnhDa1k1c005OUlHX2hGX0c0ZmtIVE1kYTZFcE5kdDVLSmtnNnRQVzNiVTJKckdzRUg2bHhZLWlDdEszZw?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 07:43 UTC",
+        "score": 0,
+        "title": "Renes Market Minutes - Bitcoin wertlos? Aktienmarkt stabil! - stock3",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlRScHN1Qmk4eUNJd1RYWnJ4YlZkWHI2d2JEODJJWGlHdVJfdU1sVFlsYkRPai1hMmhMM3JJckl2UDdUQklYN3E0WEFPVEhHZHJGU0ozdDdPblFSVm1sS25fUE1NMUxjQnFzTVJjempGSE0temQwVVd5c0c4eE1uV1lWT0c1a0dYLVJiMFB5MVFxZw?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 12:31 UTC",
+        "score": 0,
+        "title": "Krypto-Währungen: Sorge um Verschlüsselung: Bitcoin auf Zwei-Jahres-Tief - Tagesspiegel",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVm02MHJGRUxiR19yU3JWMmVObU1SQ29jTFVJcmFkdW9SYUxxcnV0WTdUSk53X1k1WF9FVG9sWVpVREM0cVZGcG5hcm4xdk5nR0VELWJuWEdqbk5zQ3F1YUYzY3U2bkZkTDJIMjNrRUhWSkpnMEJrMzZfZl9lNEtvSlQ5R2VTWXVtcDR5WkpxR0pSbS1kSnV0VmoyODl3WUZsOUFTTVZUNzlvaFZqdE1mWnRSSUdPT2NtVWlLVUNBM3o0aFQxOEY0ZHJNTTBwWGFpTmc?oc=5"
       },
       {
         "coins": [
@@ -432,28 +505,19 @@
         "coins": [
           "BTC"
         ],
-        "published": "04.12. 06:40 UTC",
+        "published": "04.12. 11:51 UTC",
         "score": 0,
-        "title": "Krypto-Flaute trifft auf KI-Angst: Bitcoin fällt auf Zweijahrestief | News | Aktuell - investrends.ch",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVFyalpCT1VWdTMwd3JEV3hRUXl1b2w1T01qdmQzM0lLblBIcUFwMWtYV2F3SjRmaHhIZEt4ZXlTS25MbGdkYWJLSlVuQzFzYnNneXhxLUNOa2xzSmRXMnBjek1lLXAtMFVibm1nWUZycVJFVUhTcFluTUswdS02UmplbGZMUTFkMC1PX3NmYWVxQnZjZXRBYXdqRUVjLV94U2l5UGlKOA?oc=5"
+        "title": "Bitcoin weiter angeschlagen - Rutsch unter 50.000 Dollar droht - Panorama - SZ.de - SZ.de",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQXdlN3FUX3pYemkxeUs1VGhJdUJpNFRDWTRpS0tpaFFRV2dUaUNuVVZMcmZHcndORnJkazQydVY4RjFvZ1prVWZxS19GNEJFdGd5LVNfWTQ4ZUx5a294U0dVUzdDd1VZRVMxVUNkQTh2cngzaDNyeEdBak9JXzBoUEhRdWJEQmVGVm0wbktQMGd0R3k4NXZ6aThQblJWenljODgxLW90YzBZNE9W?oc=5"
       },
       {
         "coins": [
           "BTC"
         ],
-        "published": "04.12. 11:19 UTC",
+        "published": "04.12. 08:52 UTC",
         "score": 0,
-        "title": "Bitcoin-Firma vor dem Ausverkauf? Metaplanet darf 6.600 BTC abstoßen - BTC-ECHO",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTlMNmJ5Smp6TmtJUVBUVzZzNnFCc183U1BpblozMWY0eGxIUzFXWjE5SGxUNVdjdktZaUhPVm1VR2tvdXVHa19MTVJSOU5mTjVIU3lFR3QzV3BxNzBjMmhDS1p4SmVHTi1ZTk1vSHZpTUpiN2I2bnF0eGg0SzF1VTBSenlyTHBKdk9XTjlYcGtJaGhYU0RLZm1YMUg1Zzdl?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 05:47 UTC",
-        "score": 0,
-        "title": "Warum ist der Bitcoin gestern so brutal abgestürzt? - MoneyToday",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQck1ReDB4cW1qY3lPWGlGLTJxWkRSUDRjRlJ4b2I5TWlESERsZWlGM3RyTjdLZG9pYmJaeDNiQzIwUzZFZUt2TzBWSFBIR1VzUXIwcHNieENhWTd5XzZnMHlvMnNVZ09ETFNNUUx1anVHaWJnbjFNR2dKazNUajlZYS1Ya0pDdy1DVGc?oc=5"
+        "title": "KI-Angst: Bitcoin-Szene drängt auf Verschlüsselungs-Upgrade - Trending Topics",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LLU5VTGUxOXBUcjVEaHkyZDBSMmxRQ3BHNFdSREluOWZ2Q3M4LTFOa2VEaG4zdThvZXpTcEhWeFNEVGlRTWdFSVpsR2VaYzBFampHVVhQNUZpWnRwNGs3WklDZVdUMVQtdVViMDlSYmxrM0VBSGw0WDVCYkw?oc=5"
       },
       {
         "coins": [
@@ -468,6 +532,60 @@
         "coins": [
           "BTC"
         ],
+        "published": "04.12. 08:12 UTC",
+        "score": 0,
+        "title": "Bitcoin fällt nach Warnung vor Kryptografierisiken – welche Systeme gefährdet sind, lässt die Warnung offen - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbDVUTFppWFdYWVlkdElRdjNJMGMyRVNENHR4alFoeGFCd2IzTXZVeTBiM0ZJMDE2aTR2aFR1Y1RoM1VCd2lEODdMYTRtcjdVcVpDUHM5V3NKdnFGTEVZUFJaTUdITExlMzBGc0lLN2t3WXI3eV9zYldmWjdiNklDMUdBSFhwMmQ4X0c0b0hfekxBWUphNDRkSTBiX3Z6UUZYWjlRQUY1TUR6Slo1VzREZ3VHeU1PbFVZclhHSk1TUWV0eWN3TWVsVg?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 09:36 UTC",
+        "score": 0,
+        "title": "Charles Hoskinson warnt: Satoshis Bitcoin könnten gestohlen werden, wie reagiert der Bitcoin-Kurs? - Yahoo Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzNvMU5vYXR2bWhTS0xXX21BWDVKYmNWaDJKUjJ4TFBWYW5HWC0xWk0zaXdtNjFQZ09DMXdmT1cwOXp0bmZENE5SSzhqM1RldGJIREEyX3lLZGFXRm1VTFVtSFlNME9sclBzTUNXZldVOG9EWHlRdDNIY21yQlJreDlwVU5jQmVMRFcxd2FxdnZNWVFVSy1zUVdpZVc?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 12:50 UTC",
+        "score": 0,
+        "title": "Bitcoin-Kurs fällt: Anthropic-Forschung zu Verschlüsselung verunsichert Anleger - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa0RhZTlxUE5QeHJmcEpOZjZGeDJLOURYWGhMUS13dWVIYzBMR3RnS3NmTEhSa3BWSUEycDMyMmZjczZQdWZnZ2MzVFVjSW9xak5TajNPVkdNaWdtVHZkeEtmVFBwZGZZd2Z0NEVpRjZnNEFxejV3MVd0XzZIUTFCS0NhM3JGZEt3Z1dkMmxadmhTY1pvUzZEYlJvOFl5aWxPN3pNaXR2bkt5S2ZLQ1dhcWhMbjRtbThnWENnYk5UeDZBdFhZYS1xU1ZVUkxPOW1KOTJGQTdfSXFybkxTYzFTWA?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 11:19 UTC",
+        "score": 0,
+        "title": "Bitcoin-Firma vor dem Ausverkauf? Metaplanet darf 6.600 BTC abstoßen - BTC-ECHO",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTlMNmJ5Smp6TmtJUVBUVzZzNnFCc183U1BpblozMWY0eGxIUzFXWjE5SGxUNVdjdktZaUhPVm1VR2tvdXVHa19MTVJSOU5mTjVIU3lFR3QzV3BxNzBjMmhDS1p4SmVHTi1ZTk1vSHZpTUpiN2I2bnF0eGg0SzF1VTBSenlyTHBKdk9XTjlYcGtJaGhYU0RLZm1YMUg1Zzdl?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 06:40 UTC",
+        "score": 0,
+        "title": "Krypto-Flaute trifft auf KI-Angst: Bitcoin fällt auf Zweijahrestief | News | Aktuell - investrends.ch",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVFyalpCT1VWdTMwd3JEV3hRUXl1b2w1T01qdmQzM0lLblBIcUFwMWtYV2F3SjRmaHhIZEt4ZXlTS25MbGdkYWJLSlVuQzFzYnNneXhxLUNOa2xzSmRXMnBjek1lLXAtMFVibm1nWUZycVJFVUhTcFluTUswdS02UmplbGZMUTFkMC1PX3NmYWVxQnZjZXRBYXdqRUVjLV94U2l5UGlKOA?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "04.12. 06:21 UTC",
+        "score": 0,
+        "title": "Warum ist der Bitcoin gestern so brutal abgestürzt? - MoneyToday",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQck1ReDB4cW1qY3lPWGlGLTJxWkRSUDRjRlJ4b2I5TWlESERsZWlGM3RyTjdLZG9pYmJaeDNiQzIwUzZFZUt2TzBWSFBIR1VzUXIwcHNieENhWTd5XzZnMHlvMnNVZ09ETFNNUUx1anVHaWJnbjFNR2dKazNUajlZYS1Ya0pDdy1DVGc?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
         "published": "03.12. 19:05 UTC",
         "score": -2,
         "title": "Frank Thelen über Bitcoin-Crash, Quantencomputer, Kryptowährungen und KI - WELT",
@@ -475,21 +593,12 @@
       },
       {
         "coins": [
-          "XRP"
+          "BTC"
         ],
-        "published": "04.12. 08:44 UTC",
-        "score": 0,
-        "title": "XRP-Prognose: Warum Ripple 2027 erneut stark ansteigen könnte - aktien.news",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0o4YXhaWVhMTk1fSzBGcWgySU1uTkZjVjFNMkNoTjQ3emNTNzBLX3k2ZUxnR3huWFNlbHNfN3Rtb2dYdnlPMzVQeDRhRFFWZnJGb0M4REVXZ2ZpbDVFNlNBbUdFTm0wdmxKUXlneEk0U0ZWNkRXMHI0MTFucWhHelcxY1d0eFkxd3o1Mw?oc=5"
-      },
-      {
-        "coins": [
-          "AVAX"
-        ],
-        "published": "04.12. 10:03 UTC",
-        "score": 0,
-        "title": "So viel Wert wäre mit einem Avalanche-Investment von vor 5 Jahren verloren gegangen - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSFR2NXNBYW5XczdXa3Z5MWRrLVU5TlN5dkIzV0w5SFhoTWg2Um9oWkNzWk5JczRfcGxudjhEUkhkcl9ob1lFdjB5VXZVS3hYZ2Z6ak0yM3ZFSXpOd3puOFl3RXAtMmo2THB0YnNoWW9PeDBfM0M5X0d4Q0szZDd1emVwMWdXUjJYWlhPZmk3Yi1QWm9taEgyWGZHaXlYcnVIODUwVHBsekVOUTA0SGFXOGVWYmxOSEZ0WXdxY3Y3UEVBcXBSYVB4TGp6bGZwdVNTbVE?oc=5"
+        "published": "04.12. 12:06 UTC",
+        "score": -2,
+        "title": "Nicht nur Bitcoin: Auch Banken und SWIFT müssen ihre Verschlüsselung umbauen - Trending Topics",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QOWw2TFFZblhKN2xGVGdzMUtadUFpY3IxMGpVelg1bFFfaXlTSDByNkpvR0xvTDQ3Y0tkYjBCM3ZfMm5SYVFXTDJfNGJuVTFycjlFMHRsbmlVeWE0Q1ZWSmY3dWZ2RHFhN0ZUMWZHalc5bmF6cF9wYlYwbnR0Zw?oc=5"
       },
       {
         "coins": [
@@ -504,15 +613,6 @@
         "coins": [
           "BTC"
         ],
-        "published": "04.12. 05:02 UTC",
-        "score": 0,
-        "title": "Cramer empfiehlt Gold für Neugeborene, lässt Bitcoin außen vor - Yahoo Finanzen Deutschland",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0FPdGpFVzR3a3NVN2Y4cVlPOUIzLVRGR3Z1WjFyQUZRczlyWndSZkFtdGV5ZTRqRk9xQTZtc25WRnZiVkU1d0QwSjh4alBRNVZ0Q1QtY1BEczR4MlZLejhkY2o5S2FIdVNkcTVxUzZ1ck9ucjV0TDFIWUFQcVUwSWZzZUtLdjZXZFJITEg5U21LMzRBWFVBZ0dwcWhfc1E?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
         "published": "03.12. 22:58 UTC",
         "score": -2,
         "title": "Bitcoin-Crash Richtung 50.000 Dollar: Jetzt geht es um mehr als den nächsten Boden - Finanzen.net",
@@ -522,110 +622,10 @@
         "coins": [
           "BTC"
         ],
-        "published": "04.12. 06:59 UTC",
+        "published": "04.12. 07:39 UTC",
         "score": 0,
-        "title": "DAX-Prognose: Stabil, Bitcoin schwach – US-Jobdaten, Infineon, Crowdstrike, Nvidia, OpenAI im Fokus - Der Aktionär",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcHgyRExOQVpvVnRNaTJ1bmZmc1VHRHNHV0F1akpsazB0elFtRkplVlFRMzc4dlM5RkVWWWZSejBDTlhpbnQtVGFMZ005anhrdGVLTzBUUkNxVW5Nc09WbG96U2IwaEJFUWJRWG5lb0Q4eVA4UlIzS0NtZmF2RnZaTkVmalZ2cjRzczNyNWNTdExIS3RPSlhlYmNETW1hSWFxci02eXl1T0xXdDdFV0phYWV1azRkdDJUUE1YdGI1NTAwdzJqR2xPVXlkRk1fMUdaRVluMGVlODQzLXJtdmlVZ0JXcw?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 08:48 UTC",
-        "score": 0,
-        "title": "Tagesanalyse: So entwickeln sich Bitcoin & Co. am Freitagvormittag - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTU5mTFFFVmpqelNsVlJXeUhOMlhpeC1taTVpaUx4VEkwVU1KdHU1bFVOTVJvcUJXekJnLUQ5WU9lY2txNFlUY2VUa3VDbzhzNVl3NjJIMk5YN2dDUV9ZT1VrQi16aF92RjhIVTg1UnI4Rk83VmUwd2t0bmJuN253UTRn?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "03.12. 15:02 UTC",
-        "score": 0,
-        "title": "Bitcoin: Bitcoin bricht wegen Sicherheitsbedenken nach KI-Fortschritten ein - DIE ZEIT",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1RQYWNCLXpScV9uWjN3aWxwbC1ibThvN3Y3Ny0zLUJBODc1X201RjRQT1JvXzFyYkUxNFBjSEt4R29fUUhad1JudUJMVlgxR0FsXzdBLXc2ZjhTV1FUclp1aTNDNWhzMzh0UUZtdmQxU3ViVkt0MVFuQ0dIdE8wZXF2eHA?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "03.12. 21:04 UTC",
-        "score": 0,
-        "title": "NASDAQ-Aktie Strategy bricht ein: Bitcoin fällt nach Quantenwarnung der NSA - MSCI-Aus belastet zusätzlich - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMDRGY1V6azkxVnBOTm13UkZ1X1pVV2l1eVl3aTdPbUgzQ3MzRy1INzZ4T0JsQTVIV2FlS0VWcVY4cGl5Wi1XZ1J5X1VybFdRX3FIcTVhTzNYY0E2bUNIdERqRmpTNTBrNFZNTlo1Vl9FOFl2VjQ5Z2Y4M1FJNkJfbEZsSUx2RHQtX2tXVVFqYXFaWWVud3ZuWW0xT3FMM2dROHZwbVpZeE8zV2lFQmZEWDRhVE02cFFhMUs1T0VSV2xWdGRiYldhM3A2N1VydmFpZUQwYWFvM1BJakVVQ2JibHFxMGR1NG1j?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 10:58 UTC",
-        "score": 0,
-        "title": "Bitcoin Weekly Forecast: BTC’s year-end fate rests on US NFP as sell-off deepens - tmgm.com",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMHIwQjRsaUtGcllDNzRMdmF3SW1QMnU1Q1lHMjl2dVlzeDFjdVlKaUxMYmR3c2tRX19tZDBfTmNwcmdEb20yYkNMdko0NWhsTlB3SEtWNGUyMzVIaFJ4S3NfVndzY25DNndXVThsdWhRUk82Z0lzcEU4TTFMRXNTcXY3ZEZKTUJheXVJM2trUm1oTVplUXZkODhuNnVURGJfSTJ5OFp4Si0xOWJOOUEyeU9CbDJ5a2NtVkJEWkJRY0YzLWFYOHVDRmwtSGpvdTBha0xYdkc5WEVlYnJY?oc=5"
-      },
-      {
-        "coins": [
-          "BTC",
-          "ETH"
-        ],
-        "published": "03.12. 18:30 UTC",
-        "score": 0,
-        "title": "BlackRock: Warum die Nutzung von Ethereum und Co. alleine nicht reicht - BTC-ECHO",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjh5djlQTFppYjdUZzIwM0ZXZTJ2SlhkeHFyMzEtRkpqck5yalV5RTJ0NmJKdXNKSm16WDhrbmpQWE5LMnV1d1JQYXZSN0V4LWY2QnpVb19aejdOenlxQ2s4TWdoaThjT0Z4dm92b1pLWENXZEc3ZGtGZGRmWldOSGgyaUw3aURvb2ZoaXI1VWdpbkxGSVh3V1Zncw?oc=5"
-      },
-      {
-        "coins": [
-          "XRP"
-        ],
-        "published": "04.12. 09:19 UTC",
-        "score": 0,
-        "title": "XRP: BlackRock warnt vor Nachfrage-Trugschluss - Börse Express",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdGtzS2hnUTRYdDRIUmZ6eTFJNXM1VWE3MHI5TnJRVW93bjNyYUVDeGIwR0Q1M1g2S1hCTG9ITFZYV1RuOXpHOU9LeXVST1JTQVY0bUE1M3ktaXpHM2hIcC03bmVscGRVMGlwTDRyYXE5Q1JNMnBEM1paNlJsNGdmdGpuQ21WcGlfWm9udFNHaXUxR1FMSDRxT3VQTHpiQQ?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 09:18 UTC",
-        "score": -2,
-        "title": "Bitcoin-Crash: Alarmstufe Rot – was droht Anlegern? - sharedeals.de",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rckkxWkk4TjBVajlYRVFEUXZ2N3U1dUM4UmZJYUhFRTJCZFBOS2V2eFl5OGdHdm1kOF82RUJnRzRxTllFR0RscWRlNkRuNU9paktZQlFHa2F3MlJ6V19qMkY0X0NOZUZ3Vl80eG5saGR2ZVlNam54ckZmX3hFRDg?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 10:25 UTC",
-        "score": -2,
-        "title": "Core Scientific Aktie: Der Ex-Bitcoin-Miner steigt bis Jahresende komplett aus – perfektes Timing im Quanten-Crash oder teure Wette auf KI? - AktienCheck.de",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDRzdFhRRXVpOWtzT1Q3OEJENk43S2RwS1Exd0tJbkdBbWpOcXYxdHFEVE9ac042Q3plam9kemEyck9wdEJOTzBjRmJRVlM1enhfejY0dU92RTc0WFhoaEE0dHZ3TExsVDVBZWhzS0t2Rk9TYWdVR0tod3EyWlIwbTRVN1luMDVOWHg4bDlHWExCcHFBMmJTLUliMjdoTDFqZHpLdy1nN0ZRb0VU?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 04:16 UTC",
-        "score": 0,
-        "title": "Japans Metaplanet könnte Bitcoin im Wert von 400 Millionen US-Dollar verkaufen und gibt Ziel von 100.000 BTC auf - CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNkVoTnBRRFdKWHptMmlGYTZGeWtGTE9hbXVYclRud2s4dV9fYlJWbnpsTlZfcEY5Mm4wblM0VldhU2R4MzE3ekdRWG1LRzNXTkZaWnpaVlZYcTc5bFM1OEJGR3ZuX3J0UHBhcW8yVXdKV3NKekV1SGllQ2lYVjE3TW9qUkYwcmMyQ2Ewc0VoMW5NbGU3ZDFGeUhlRE1Tc2puYXk0Y3Y2dVl2cTlaTXlqa1YwMmlsV2U2clJRSWhGZWJWR0E?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 08:53 UTC",
-        "score": -2,
-        "title": "Der Börsen-Tag: Bitcoin weitet Verluste wegen Sicherheitsbedenken aus - n-tv.de",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWFSaDBIakpFTXcwd1lqN2dWVHN1X21jWG1fWWkwc3dWbjZGQTZva0dMSDRvQmZHbGc3cW1mVnJfeGlza2RNMldMeGRXQS1NQW4yZ3JhVzFRTXl2aTgtX3hrdk8xVDA5cE15NnZsdnp3MC1iaC1GeWgtX2lXS3FtaWJoOWJNOWhrNW1Vd1VlNTEzeGpWTHRORlZQUlhoM1BXZUxMTmJOZFU2TFVaY21qWlR6d1R6V0k?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "04.12. 08:26 UTC",
-        "score": 0,
-        "title": "Der Börsen-Tag: Bitcoin angeschlagen - weiterer Kursrutsch - n-tv.de",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0h5NFN1YVFUb29jWEo1WVNqRlYxRVBvVURBTmNyNDhMeHhlTVZrS2Nuc1pNSThnaHFoc25uT0hpUXp0dFZfNWZQcUpOLThoUFlrR1c1ZDB5UHZDemtwZ0pkdlVfaHM1dFEzOUl4WFFaLUowYWpBYmZYSGI0dlRlazNKaVduWXRndVZueG1sVUZQRE9HZzRwbU5MVC1tQnBsZ1c5UXdn?oc=5"
+        "title": "Kryptowährung: Bitcoin verliert weiter – Rutsch unter 50.000 Dollar droht - Handelsblatt",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb0U3Z0ZJWUVFLVRwNGJaRTlMNFU3VkdYaVNZZEgtNkthQ0JPLUdfRGdFVktNWlhYczVKWUxzWTAyNWlLd3ZCNUlJalQzNklwTGg0NkFONVN5YTRmY0RJWlItYXhuRzRJSGNHM1c2Ty12TGRmc2lLVTFMa20ycHJEQ19QRm1WdjRnWkxzU3VPVlJKOUFhNVpTVVZSYnhzTGNvZkZDcTI0dWRxV1lCVnl1Vkt0YTFBdzFKaVVYb0FpR1llRTlOQU5kZ241QXp1SG4zNUdDSFRNSmpjdmFQWE0zaVh0RGY?oc=5"
       }
     ],
     "news_by_coin": {
@@ -634,19 +634,19 @@
         "score": null
       },
       "AVAX": {
-        "count": 1,
-        "score": 0
+        "count": 0,
+        "score": null
       },
       "BTC": {
-        "count": 33,
-        "score": -16
+        "count": 36,
+        "score": -14
       },
       "DOGE": {
         "count": 0,
         "score": null
       },
       "ETH": {
-        "count": 4,
+        "count": 3,
         "score": -2
       },
       "LINK": {
@@ -658,14 +658,14 @@
         "score": null
       },
       "XRP": {
-        "count": 7,
+        "count": 6,
         "score": 0
       }
     },
     "news_error": null,
     "news_score": null,
     "peak": 200.41656915516032,
-    "price": 67.15,
+    "price": 65.89,
     "shares": 0.5852541121049207,
     "symbol": "SOL",
     "trades": [
