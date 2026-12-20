@@ -3,7 +3,7 @@
   "shares": 4.94945,
   "price": 38.49,
   "peak": 1002.6039740000001,
-  "tick": 686,
+  "tick": 687,
   "halted": false,
   "symbol": "NVO",
   "trades": [
@@ -302,67 +302,76 @@
       "equity": 986.67
     }
   ],
-  "last_step_at": "2026-12-20T01:28:26.780037+00:00",
+  "last_step_at": "2026-12-20T06:59:59.051349+00:00",
   "crypto": {
-    "cash": 154.8501843831179,
-    "checked": "2026-12-20T01:28:26.780037+00:00",
-    "entry_price": 5.777,
+    "cash": 195.17100658465938,
+    "checked": "2026-12-20T06:59:59.051349+00:00",
+    "entry_price": 0.0,
     "error": null,
     "halted": false,
-    "last_decision": "Krypto-Position halten",
-    "last_trade_at": "2026-12-17T02:51:18.280357+00:00",
-    "last_trade_date": "2026-12-17",
+    "last_decision": "Virtueller Krypto-Verkauf",
+    "last_trade_at": "2026-12-20T06:59:59.051349+00:00",
+    "last_trade_date": "2026-12-20",
     "market": [
       {
-        "change_24h": -0.13,
-        "price": 46913.14,
+        "change_24h": -1.12,
+        "price": 46498.24,
         "source": "Coinbase Exchange",
         "symbol": "BTC"
       },
       {
-        "change_24h": 0.06,
-        "price": 1561.64,
+        "change_24h": -1.14,
+        "price": 1546.54,
         "source": "Coinbase Exchange",
         "symbol": "ETH"
       },
       {
-        "change_24h": 0.87,
-        "price": 60.0,
+        "change_24h": -0.98,
+        "price": 59.47,
         "source": "Coinbase Exchange",
         "symbol": "SOL"
       },
       {
-        "change_24h": -0.23,
-        "price": 0.7883,
+        "change_24h": -1.45,
+        "price": 0.7819,
         "source": "Coinbase Exchange",
         "symbol": "XRP"
       },
       {
-        "change_24h": -1.33,
-        "price": 0.13231,
+        "change_24h": -2.92,
+        "price": 0.13147,
         "source": "Coinbase Exchange",
         "symbol": "ADA"
       },
       {
-        "change_24h": -2.08,
-        "price": 7.869,
+        "change_24h": -1.33,
+        "price": 7.863,
         "source": "Coinbase Exchange",
         "symbol": "LINK"
       },
       {
-        "change_24h": -1.19,
-        "price": 6.077,
+        "change_24h": -2.16,
+        "price": 6.017,
         "source": "Coinbase Exchange",
         "symbol": "AVAX"
       },
       {
-        "change_24h": 0.28,
-        "price": 0.0498,
+        "change_24h": -0.68,
+        "price": 0.04958,
         "source": "Coinbase Exchange",
         "symbol": "DOGE"
       }
     ],
     "news": [
+      {
+        "coins": [
+          "XRP"
+        ],
+        "published": "20.12. 02:54 UTC",
+        "score": 0,
+        "title": "XRP XRP (XRP-USD) Live-Preis, Nachrichten, Chart und Preisverlauf – Yahoo Finance - Yahoo! Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfamNJR1NaVmd3SFJ1Y3dZNkRyVTE4Vk9IM3YyYUFRLVRxR3oxeTNDZnhybUREXzhXcTRMaEFUOUVxZmpJR2UyTlJMYmxMc2R0bVljX1V3?oc=5"
+      },
       {
         "coins": [
           "BTC",
@@ -384,12 +393,12 @@
       },
       {
         "coins": [
-          "XRP"
+          "BTC"
         ],
-        "published": "19.12. 20:44 UTC",
+        "published": "20.12. 05:48 UTC",
         "score": 0,
-        "title": "XRP-ETFs verzeichnen schwächsten Monat: Fällt der Kurs weiter? - Yahoo! Finanzen Deutschland",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0tWWmNWTnYyYnF0cktZR1lyZUhveWNlb2REdWw4ZzlIanAzek9SUW5UVmoyQ0V6RDdEZFcycEN5RW13eFJDMzhrcnNvU3g4RHpKNnBPZW9UWkhGcWR6bzRKUmw0N3FGd3NWd25jc0lvNVdyeWs0R3F5QW1kSWdfanVlU1NRWVVvNjhiNGRtR2RDZ0RFekx4TUZUQUszMDZE?oc=5"
+        "title": "Bitcoin hält sich über 46.000 Dollar: ETF-Abflüsse und trübe Aussichten für 2027 belasten - Investing.com Deutsch",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOREs1THZmc0Etb3FVemowWlJQSnk2T0JLeVhLOHdtaUxKMUIxeFlIemlvZ1U3OTA3ekJMT3FwY1VncE9CZUtTQTBNb1owZURPdjc5aVlhNGZZNUs3ZFZjS3pzeDVMMEhGOU1nd1hVa3ZWMFNhci1TcVZZN1NFbUR1RHFwLXN3cDhYYnZ1MWJxNmgzZlA1LXVHMEx2WktxNmJRdEFIc1hBcTZvWWdoZlhTMG1RSlAyUXNfMDI5NjR3Ri1iYlVnQk5Ya2xqVE9fLXRLeEhPendKdDdRVGlW?oc=5"
       },
       {
         "coins": [
@@ -413,21 +422,19 @@
         "coins": [
           "BTC"
         ],
-        "published": "19.12. 06:03 UTC",
+        "published": "19.12. 22:38 UTC",
         "score": 0,
-        "title": "CoinShares Bitcoin Mining UCITS ETF | IE0008EKJPN4 | A42789 - extraETF",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ISUlvS3RwMXZDUFFzaUlobFVMdTNWc00zMm1Jd0hzSWZQUENZd0k2MWlfUWtwenZobmRBMENKQkdwTHc5a1pabUdLUHBwZi0yZFNUeGY1V3BCYkFR?oc=5"
+        "title": "Bitcoin zeigt ein seltenes Signal, das bereits vor einer Kursrallye von 26% zu Weihnachten auftrat - BeInCrypto",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xcko2VENYREVOMmk3X2w3dXJsU3FNNFczVHJtTWQxcjM0Qnp2czM5dVBOTUpHdGlScTM3UWVaQlV2b2JvTjlUY1RIcTBDTzAxUU5WYzUzLTdhU3lNakFHZG5TSXByVy1qRm5IVC1qTWZmQQ?oc=5"
       },
       {
         "coins": [
-          "BTC",
-          "ETH",
-          "XRP"
+          "BTC"
         ],
-        "published": "19.12. 16:23 UTC",
+        "published": "20.12. 03:45 UTC",
         "score": 0,
-        "title": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Samstagnachmittag entwickeln - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1R0Y1BTOVpLYlZKdUtBRGUwZTRWajFLNVdQQmhvLXFMa29WeFVVcnFySVEtODlBUWViUld2NHZuRTR6MXhLRDdVMUpTM082ZEpiN2VVZHZTR0d0UGJjMTVxZGlDWDBBRUlSVXZ3UGZZczd3WC1Qc1djSUtqMGhmZlBFMC1fWk5qQkVXV3Y1czJ5WHNRNEotQjZveUxKY04zbWh6T1Jrc3RxMkVQMkhUSTVwUjEwdlRhemo2N2Y5OVVFZVdiT04wMk9jYVBnMGhr?oc=5"
+        "title": "Strategy Inc Aktie: Analyst will Bitcoin gegen Schulden tauschen - Finanztrends",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQU1MR0J4NFQ5SnBKU0s2WjY5UjhxLVRrZ3diNmc3S3ZDUjBxT0xqLUtGdU96cnB4QnhQMW9JSUpnUDEwakdCVzJXOW9RdUYzdE5VQ0FDcVp2MWpFU3oyTE9VYnBQUHRPdHgwM2JJWTlRRG10TzgxNUNpV243b3p2c3ZOQy1OdEdFWWZQdGw1eFZsSkxYS3Y2M2h4b2FWUQ?oc=5"
       },
       {
         "coins": [
@@ -437,6 +444,16 @@
         "score": 0,
         "title": "Bitcoin-Kurs nach dem Absturz: Welche Kursziele sind realistisch? - sharedeals.de",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1Y2ekJzcUJCZmoxX3Nvc0VSZ3c0aGJ3UWhSLXRDT3IxTmVIS3pWXzJCWlB0T2dLRFltZXJhM1FfS1BnclozcWM5Y1AtS3EwMWVTUkwzQ2hUNE9UM0pSVkNYSS1UZGJEMzUzTXdlVWxHdjZ0MTVTMWluZEVGdkw1ZU1NODdhakZ5TGo0OGkyb2ZnbHFn?oc=5"
+      },
+      {
+        "coins": [
+          "BTC",
+          "XRP"
+        ],
+        "published": "19.12. 16:23 UTC",
+        "score": 0,
+        "title": "Aktuelle Entwicklung: Bitcoin, Ripple & Co. am Samstagnachmittag am Kryptomarkt - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1R0Y1BTOVpLYlZKdUtBRGUwZTRWajFLNVdQQmhvLXFMa29WeFVVcnFySVEtODlBUWViUld2NHZuRTR6MXhLRDdVMUpTM082ZEpiN2VVZHZTR0d0UGJjMTVxZGlDWDBBRUlSVXZ3UGZZczd3WC1Qc1djSUtqMGhmZlBFMC1fWk5qQkVXV3Y1czJ5WHNRNEotQjZveUxKY04zbWh6T1Jrc3RxMkVQMkhUSTVwUjEwdlRhemo2N2Y5OVVFZVdiT04wMk9jYVBnMGhr?oc=5"
       },
       {
         "coins": [
@@ -452,16 +469,6 @@
           "BTC",
           "ETH"
         ],
-        "published": "19.12. 07:04 UTC",
-        "score": 0,
-        "title": "ETH-Professor Florian Tramèr über die Sicherheit von Bitcoin - SRF",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPakZ2ZTA0NXlXbGNwa181UlRybWlCQVU1M09fN1d4LVRnZFNvN2YwRWs1NDczdU5TYVNmWUItMk5OVS1VN2k5MzNBTkg5Vm1oUEtIczcyQXJxNWJPQlVfTGpHVkRJUm5WamgzelVQWHVoWk9UZjhtUl9la2d2ZEktWFlnRHV2UWdQc09jOU54Z1pHTGhobXRBbmctUGlQejF4Tm9tM1hETTlwemNNcXlBQ2NCZnhLSFU?oc=5"
-      },
-      {
-        "coins": [
-          "BTC",
-          "ETH"
-        ],
         "published": "19.12. 17:08 UTC",
         "score": -2,
         "title": "Bitcoin steigt um 6 % auf über 47.000 US-Dollar – Krypto-Rally führt zu Liquidationen von BTC- und ETH-Shorts im Wert von 313 Millionen US-Dollar - CoinDesk",
@@ -469,13 +476,12 @@
       },
       {
         "coins": [
-          "BTC",
-          "ETH"
+          "XRP"
         ],
-        "published": "19.12. 16:00 UTC",
-        "score": -2,
-        "title": "Krypto-Engagement italienischer Banken: Intesa Sanpaolo meldet zum 30.06.2026 weniger Bitcoin- und mehr Ether-Fondsanteile - PresseBox",
-        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObFhZNTdXRThfSjZyanNkdmlLWEE2WThOOHhtRGxiXzhvOGRKSklPMVZRc2JZMERCd2s1TmM1SDZCclNWTHY3eXJBOTFueEZYRHVnSm5fMkhEaS1ZcHU1ZGJLdG1CcHQ1OHoxeU4tTzNGdS0tMkMwaWllbkZ3ZFN3aTFSdzJoZldfSVJIY3VKODVxOGxvZnRWY0hkbXdGSHVGbVIzSXFjajBseUpYZDVjUE1sRHd6SHlBNVhQQzU1ckliT1Bobi1OQTRkWS1XYTd5YVFZWENQTVNXSWxjRGt2bXRiNjF3MTR3bkwwZmJWZ0EzdFBZR1F5aFp5Qm1iM3oxb3A3S2RjTEgtdHRvMWdEVFpnSmpSWHJ2b3E1VA?oc=5"
+        "published": "19.12. 20:44 UTC",
+        "score": 0,
+        "title": "XRP-ETFs verzeichnen schwächsten Monat: Fällt der Kurs weiter? - Yahoo! Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0tWWmNWTnYyYnF0cktZR1lyZUhveWNlb2REdWw4ZzlIanAzek9SUW5UVmoyQ0V6RDdEZFcycEN5RW13eFJDMzhrcnNvU3g4RHpKNnBPZW9UWkhGcWR6bzRKUmw0N3FGd3NWd25jc0lvNVdyeWs0R3F5QW1kSWdfanVlU1NRWVVvNjhiNGRtR2RDZ0RFekx4TUZUQUszMDZE?oc=5"
       },
       {
         "coins": [
@@ -498,12 +504,12 @@
       },
       {
         "coins": [
-          "AVAX"
+          "BTC"
         ],
-        "published": "19.12. 07:03 UTC",
+        "published": "19.12. 22:23 UTC",
         "score": 0,
-        "title": "Carolina Hurricanes - Colorado Avalanche - 18.12.2026 - NHL.com",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90UkVVbi1xNk1HYzl6cXJ3LXZYS3BLSzJKTlFOSmRRQWpMci1PRzlxbGtramZkQ3dHQ2xlRTgySEhsWkpLNUdFSlBMYkRJQVI3eXhKZVM5MnBYQVJ3UzBPMzk4T25QZ19FNXA4Um1mbnlpcEw0?oc=5"
+        "title": "BITCOIN - YEN Nachrichten | BTC-JPY News - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jMjJ3azZzb1dsR1gtSnpCOVItMk1UaW84WWR1LWxySXNQOGExUFRNWldZX3BSOEp1dW4wZXhmdjFTVmNLblpFZUZqVE93TndEekJaVE9KSkgtX3ZIdmtiMnE3VVJHUl91eGJpcVFpS1ZkQ2hJVGxjMTRwN0wwOEU?oc=5"
       },
       {
         "coins": [
@@ -513,15 +519,6 @@
         "score": 0,
         "title": "Nicht die Fed rettet Bitcoin: Santiment verrät das wahre Boden-Signal - Bitcoin News",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEtHa0liWnA2bks0bFQzdS1rWF9PV2xqUXB0R1RDZFlLcmdRNHhfVGY3WXZaWTZaUTdqd2VHX0hhQjVYcDBxdF80Q050UjVUVGI4WEpTMU1iazAybS1mZ2JOT2hQVnQ5bjFoM011Nk5MSFFvbHZwNXR6amtOMldnYXV3Z0xtd3A4UXAwa1lSbWc1b1lhRlo0S3JkMTZXSExfQndhU09hVWFMQQ?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "19.12. 11:43 UTC",
-        "score": 0,
-        "title": "Bitcoin-Kurs & Digitalwährungen: Das ist der Stand am Mittag - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQVR2aFNQdldxWC10UWtYY3BSRlpPSmlZam96QWRTd1k0S2hIZjhvM3I0SEN2TWFsbFJBYng4WWV3dzIxQm5ZODRXQWRfRDU3WG4xalhBb0thWUVXcFExYnpsUHkwY25fVzhXWlh2a2lEMlFmeVlxWFFSMVBha0UxaVdMVWllMDJpV2FKamdVQ2RFcUZPSVR6VDc4MnBYX0pLRWg4a09XOGtPN0RDUWV6MDFNYw?oc=5"
       },
       {
         "coins": [
@@ -552,13 +549,60 @@
       },
       {
         "coins": [
+          "BTC"
+        ],
+        "published": "19.12. 11:43 UTC",
+        "score": 0,
+        "title": "Bitcoin-Kurs & Digitalwährungen: Das ist der Stand am Mittag - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQVR2aFNQdldxWC10UWtYY3BSRlpPSmlZam96QWRTd1k0S2hIZjhvM3I0SEN2TWFsbFJBYng4WWV3dzIxQm5ZODRXQWRfRDU3WG4xalhBb0thWUVXcFExYnpsUHkwY25fVzhXWlh2a2lEMlFmeVlxWFFSMVBha0UxaVdMVWllMDJpV2FKamdVQ2RFcUZPSVR6VDc4MnBYX0pLRWg4a09XOGtPN0RDUWV6MDFNYw?oc=5"
+      },
+      {
+        "coins": [
           "BTC",
           "ETH"
         ],
-        "published": "19.12. 08:48 UTC",
+        "published": "19.12. 16:00 UTC",
+        "score": -2,
+        "title": "Krypto-Engagement italienischer Banken: Intesa Sanpaolo meldet zum 30.06.2026 weniger Bitcoin- und mehr Ether-Fondsanteile - PresseBox",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObFhZNTdXRThfSjZyanNkdmlLWEE2WThOOHhtRGxiXzhvOGRKSklPMVZRc2JZMERCd2s1TmM1SDZCclNWTHY3eXJBOTFueEZYRHVnSm5fMkhEaS1ZcHU1ZGJLdG1CcHQ1OHoxeU4tTzNGdS0tMkMwaWllbkZ3ZFN3aTFSdzJoZldfSVJIY3VKODVxOGxvZnRWY0hkbXdGSHVGbVIzSXFjajBseUpYZDVjUE1sRHd6SHlBNVhQQzU1ckliT1Bobi1OQTRkWS1XYTd5YVFZWENQTVNXSWxjRGt2bXRiNjF3MTR3bkwwZmJWZ0EzdFBZR1F5aFp5Qm1iM3oxb3A3S2RjTEgtdHRvMWdEVFpnSmpSWHJ2b3E1VA?oc=5"
+      },
+      {
+        "coins": [
+          "BTC",
+          "ETH"
+        ],
+        "published": "20.12. 01:47 UTC",
         "score": 0,
-        "title": "Bitcoin, Ether & Co. am Samstagvormittag: Aktueller Kurs-Check - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR0VrUDZqbDdVeVJQUEQ0dlRPbFN2SHZfcFl5UGI2V2pYUnRYcXJIcll4Y1lQUWpNckF3cW1yQmJFS1ZjVF9QaHI1X0kwVklrRTBwVjA2cXR4UDMyQV8zenNtWFRlVWFfcF80SDJVMlhhXzBIcmttNjhBWUo4YUE3NGNaNVpvY05BMG5mcEhtYzRCMGNnLTFsTnppZVZHOTlrRkZn?oc=5"
+        "title": "Die Performance der Kryptowährungen in KW 51: Das hat sich bei Bitcoin, Ether & Co. getan - finanzen.ch",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVENvaWtlNUZJenhEdTIyX25ReXlYTFRzQzNLX3U2b2lBYVBMbDZVRUREVEFTeTczY3RvTEZ5MVZocXZjcU83bzVBd1RPOWQ5ZnQza21ITW9QZ0ZfZnhXTDhla194NXp2NWtZQmw5VElmVDBGaEQ5SldBV2tGTmtvUEJoNV9nZ2JkOW4zUW5sdGJlQ0tGWC1fNXJCUUZucmdJVkJ5V2tzYm9xLU54UlFPTjgxaWJib0c5aVZhS1dDXy1fUW10Y2JKUHJaUTd3M1Y5R1ZqaDloNEE?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "19.12. 19:33 UTC",
+        "score": 1,
+        "title": "Bitcoin: Erholung unter Quantenvorbehalt - AktienCheck.de",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVEwxUjBfTGVDc3VacEFCbkpjdmhwa2xYb0dFelhmbEZ6ZUxrVGp1cWNrRVRsQnFWRjRJTGVXSTZYQ2hqbndfTlEyWHlqN25YR1FsTFB2LXRuYXZiMTFmX1IxVHI5aHFVT1RoZy1CZVdEY3h5NjBaODJn?oc=5"
+      },
+      {
+        "coins": [
+          "BTC",
+          "ETH"
+        ],
+        "published": "19.12. 07:04 UTC",
+        "score": 0,
+        "title": "ETH-Professor Florian Tramèr über die Sicherheit von Bitcoin - SRF",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPakZ2ZTA0NXlXbGNwa181UlRybWlCQVU1M09fN1d4LVRnZFNvN2YwRWs1NDczdU5TYVNmWUItMk5OVS1VN2k5MzNBTkg5Vm1oUEtIczcyQXJxNWJPQlVfTGpHVkRJUm5WamgzelVQWHVoWk9UZjhtUl9la2d2ZEktWFlnRHV2UWdQc09jOU54Z1pHTGhobXRBbmctUGlQejF4Tm9tM1hETTlwemNNcXlBQ2NCZnhLSFU?oc=5"
+      },
+      {
+        "coins": [
+          "AVAX"
+        ],
+        "published": "19.12. 07:03 UTC",
+        "score": 0,
+        "title": "Carolina Hurricanes - Colorado Avalanche - 18.12.2026 - NHL.com",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90UkVVbi1xNk1HYzl6cXJ3LXZYS3BLSzJKTlFOSmRRQWpMci1PRzlxbGtramZkQ3dHQ2xlRTgySEhsWkpLNUdFSlBMYkRJQVI3eXhKZVM5MnBYQVJ3UzBPMzk4T25QZ19FNXA4Um1mbnlpcEw0?oc=5"
       },
       {
         "coins": [
@@ -573,19 +617,47 @@
         "coins": [
           "BTC"
         ],
-        "published": "19.12. 03:00 UTC",
+        "published": "19.12. 14:31 UTC",
         "score": 0,
-        "title": "Bitcoin verkaufen? \"Dann ist es das Problem von jemand anderem\" - BTC-ECHO",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZlhsc1o1WGU4elBtMGs2SzFZRE1fSnZxYkJDZy1laW9aMTVzeFlHWG1adnJVbVZXcTQzQkVsYk15dnNNcTlYVjNHMmt6NWRxZFJEZnJ6N3Njd2FRd25RblNyTVlSeFQ5UVFpNzM4QThnaTJOc0xJTUdGTjZWSU5kSjhJSzRDNGtOUVpR?oc=5"
+        "title": "MSTR Aktie bei 59 $: Was das 8-K am Montag zu Bitcoin zeigen muss - FinanceFeeds",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55T2hsQ1R6bGlTblUxekgtRS1UYXBCVzhrMzhlM0dCTWkyZC12N3pWeVF4UEVIMXRRTFVNVTVqMXJOX19ScWpYczY3dEFIV20yc0xnN0VPdmJVMjA2NkVfeUJ1ZzVwQWtKZ0pSblNn?oc=5"
       },
       {
         "coins": [
           "BTC"
         ],
-        "published": "19.12. 14:31 UTC",
+        "published": "19.12. 13:00 UTC",
+        "score": -2,
+        "title": "Tether: Erneut Sorgen um die USDT-Reserven nach Verlust von 6 Milliarden US-Dollar mit Gold- und Bitcoin-Wetten - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2hZc1JfRzJSZ1lMWnkzazduYU5kZk9oN3NvZDU0Z05wT3JzQ0FaeVVMQi1DVS1WNV9aYzY2eWMyeEhURWx0MTg4ZTdqSzktbVViMlJSZ2VqOUplWktLbzZQc2R6bEZfazlydVViYTJvejh3bV9IU2J1a2JGZzQwQ3M2UjE5SzZROGdZX1A5Sm1La180WDdONWh2ejI3aGpXTFhqVzU0UDgzb0xVRktJTG96MHA1eURRX0NlVER1YXY1TU1LbXZLdGc3UzdNOXpOY3hrcl9n?oc=5"
+      },
+      {
+        "coins": [
+          "BTC",
+          "ETH"
+        ],
+        "published": "19.12. 08:48 UTC",
         "score": 0,
-        "title": "MSTR Aktie bei 59 $: Was das 8-K am Montag zu Bitcoin zeigen muss - FinanceFeeds",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55T2hsQ1R6bGlTblUxekgtRS1UYXBCVzhrMzhlM0dCTWkyZC12N3pWeVF4UEVIMXRRTFVNVTVqMXJOX19ScWpYczY3dEFIV20yc0xnN0VPdmJVMjA2NkVfeUJ1ZzVwQWtKZ0pSblNn?oc=5"
+        "title": "Bitcoin, Ether & Co. am Samstagvormittag: Aktueller Kurs-Check - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR0VrUDZqbDdVeVJQUEQ0dlRPbFN2SHZfcFl5UGI2V2pYUnRYcXJIcll4Y1lQUWpNckF3cW1yQmJFS1ZjVF9QaHI1X0kwVklrRTBwVjA2cXR4UDMyQV8zenNtWFRlVWFfcF80SDJVMlhhXzBIcmttNjhBWUo4YUE3NGNaNVpvY05BMG5mcEhtYzRCMGNnLTFsTnppZVZHOTlrRkZn?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "19.12. 11:30 UTC",
+        "score": 0,
+        "title": "Bitcoin-Boden bei 40.000 Dollar? Warum Experten noch tiefere Kurse erwarten - BTC-ECHO",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkxacm9kV2l1MWM5M0xFWGtUSm14MmVfV0N4MHdIZS1qaWNKOGROVUdVaVVXdXB5YlN2UnVUMzdvT2lINEVidnpOdHF3YW5vX01nNmdtTzhtTDRUQmx5emdVeVRJU0JFNmhKRWlrY1pTc011dXJfMHBsTVEzeV9kbFhBUjd2cGY5WmUyUnFlbGdlVlZOdTJYZm50SEY5OUdFc0poanlnVUdKUFUyeVNZd2duM0w2ZUdnRUZZ?oc=5"
+      },
+      {
+        "coins": [
+          "BTC"
+        ],
+        "published": "20.12. 03:00 UTC",
+        "score": 0,
+        "title": "Strategy räumt Fehler ein – Bitpanda von Ledger-Panne getroffen - BTC-ECHO",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTTVQWldPNkFRbzNSV3BOQjJXYzlaVWVaTG92S3BWdVIxRVVlZ3ZtT3JqSHcwR3J3MzE5Z0lfdUNyVXpLOWtKQWpEekxQQ21LWWUtQzQ3dURvMHVEYTZvMmtjMG5lbDVEX3N1akxUQ1FzNGM5ZVJtcnBYOUVqSFNHRDlTWU9HMXNyX3VwQmdlOTh5SDNmTkpELUpfVWhvQUZ3?oc=5"
       },
       {
         "coins": [
@@ -600,44 +672,26 @@
         "coins": [
           "BTC"
         ],
-        "published": "19.12. 11:30 UTC",
-        "score": 0,
-        "title": "Bitcoin-Boden bei 40.000 Dollar? Warum Experten noch tiefere Kurse erwarten - BTC-ECHO",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkxacm9kV2l1MWM5M0xFWGtUSm14MmVfV0N4MHdIZS1qaWNKOGROVUdVaVVXdXB5YlN2UnVUMzdvT2lINEVidnpOdHF3YW5vX01nNmdtTzhtTDRUQmx5emdVeVRJU0JFNmhKRWlrY1pTc011dXJfMHBsTVEzeV9kbFhBUjd2cGY5WmUyUnFlbGdlVlZOdTJYZm50SEY5OUdFc0poanlnVUdKUFUyeVNZd2duM0w2ZUdnRUZZ?oc=5"
-      },
-      {
-        "coins": [],
-        "published": "19.12. 07:47 UTC",
-        "score": 0,
-        "title": "Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt - Ledger",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSVkyeUF1c294V1duaUtlN3dnaDMtdGIxMVRmcFJ3cDI3NlZILUZSajhicG43Z0hwdmZZWm5EX2VGT0tmaENDd3ZaNldlVW1Gb2VWYWNrcVV5OFk0?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "19.12. 13:00 UTC",
-        "score": -2,
-        "title": "Tether: Erneut Sorgen um die USDT-Reserven nach Verlust von 6 Milliarden US-Dollar mit Gold- und Bitcoin-Wetten - CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2hZc1JfRzJSZ1lMWnkzazduYU5kZk9oN3NvZDU0Z05wT3JzQ0FaeVVMQi1DVS1WNV9aYzY2eWMyeEhURWx0MTg4ZTdqSzktbVViMlJSZ2VqOUplWktLbzZQc2R6bEZfazlydVViYTJvejh3bV9IU2J1a2JGZzQwQ3M2UjE5SzZROGdZX1A5Sm1La180WDdONWh2ejI3aGpXTFhqVzU0UDgzb0xVRktJTG96MHA1eURRX0NlVER1YXY1TU1LbXZLdGc3UzdNOXpOY3hrcl9n?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "19.12. 03:50 UTC",
-        "score": -2,
-        "title": "Aktien, Bitcoin, ETFs: Diese Schüler machen den Geld-Crashkurs - BILD",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONGpxdFRSOVdHTmljTHJmdk44dGc1dlk1cGpRcjFORENtMmJyNlQ2ZmtXakN3Si0tNUhMUnVBOTJlY21UVVFIRjNGV1IyWXZLeERkdHNlOHhQeGtsMHJEVW81d1J4NFhQUWVlQ19ZcG9JVV9HTFpGQXpramd0ODNJcHI1aEV5YmRGbEVkT1FVZkFHeHJGaXZ0dHREaUdXVm5LT0EwM2RKdGw1X3NqS3pJRU9FaExnMDJQdzc3VERCUkpTbFR1X19v?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
         "published": "19.12. 12:42 UTC",
         "score": 0,
         "title": "Metaplanet-Aktie: Bröckelt die Bitcoin-Strategie? - sharedeals.de",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbTQ2ZndZVmRwYjd3dHc4b3E1cXY5dWJYdkdMNWNxcmUwMWJUUnMwZnZLMlp2bFpfd1B6ZG5vdUEyZFZZWmpKaVpEM3h3aWh1MWc1NzZnRmYyREhKd2k1Nk9VY0JpMklWWkJGTnA5OFdrVFNDZ3FPWTJ0RF9sODJiRg?oc=5"
+      },
+      {
+        "coins": [],
+        "published": "20.12. 03:47 UTC",
+        "score": 0,
+        "title": "SCHWEIZER FRANKEN - IOTA Nachrichten | CHF-MIOTA News - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHhXaW8wSDB2VDJjLXZ2aE9GN01jUU1uUEdEN1hMUXNKd1J1T3VKVmxuZEY0anJVeFVpZWN5Y0lSalhqNXRCWWdsQ2JnMU12U0l3TmJfV01ES1F6YUQ5bzByRjQ4dW9aNjktbjJsSmQxVTh4cXZ1MWNNWm55Zk5pajJZYkZNb1d4eFNhTzBR?oc=5"
+      },
+      {
+        "coins": [
+          "SOL"
+        ],
+        "published": "19.12. 20:19 UTC",
+        "score": 0,
+        "title": "Solana Turbo L 59.23475 open end (SON) | Kurs, Chart, Analysen | DE000CMC1AC2 - n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3dlVDlYb2E0VUxrSmZpaFVOSksyYnVIbW91MVJiNk80eFgzUk5fWXk5NzV4Qy1Tb19UUVI5eHpLVk45MkNWaTVCUTg0eHJJNHlrQ2dhUTlDdE8tbWJmSmgtNFNFUDN5eTRQTXBmb2tTT3VuazVoakFEdnN0OXllbG9fQnduUXAxNFdkQjhhbw?oc=5"
       },
       {
         "coins": [
@@ -649,13 +703,11 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMHROcWFzc2xrWWQtRFJFWW12bU5qQl83WFpIN2lFSWliRVlhSkI0Smx1TWlSVXloZTRpN3p3bS11MGs1RU96TGZib3VWU09XSFBWeE1HWXlMM3Y3YlpUTWs2RkVpNlI0UDBCY3dUcWtmTGE2am5qbVVhQkVnNnA5Mmg0X1R4SUdGZmJDQm5vSzlzVE0?oc=5"
       },
       {
-        "coins": [
-          "BTC"
-        ],
-        "published": "19.12. 20:37 UTC",
+        "coins": [],
+        "published": "19.12. 07:47 UTC",
         "score": 0,
-        "title": "Tron-Gründer Sun warnt alle Besitzer von Trumps Krypto-Dollar USD1 - Bitcoin News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHBoVWpIUFZ6QXB5Qk84X1ZuT3ZfeHJOblljM3JVc1VSclJJb3ltSDR3eGNvbUhJMkZhd3dQaGxxT2dlUUJhb3h3UzZpVHdCN0xlV0ZfZXNDWnVXdDFEZjJTX1RZdnJ3YVhtUlIwTV9MaE5GQU9Ba0NwT2NPYnRHN2drVXBFQm1qdVVYOFl0Y2FWQXRuamNubWxsUnBGbjJYYXBIbU51ZFJfdUE?oc=5"
+        "title": "Krypto-Steuer 2027 in Deutschland: Was der Referentenentwurf zur Haltefrist vorschlägt - Ledger",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSVkyeUF1c294V1duaUtlN3dnaDMtdGIxMVRmcFJ3cDI3NlZILUZSajhicG43Z0hwdmZZWm5EX2VGT0tmaENDd3ZaNldlVW1Gb2VWYWNrcVV5OFk0?oc=5"
       },
       {
         "coins": [
@@ -671,66 +723,10 @@
         "coins": [
           "BTC"
         ],
-        "published": "19.12. 14:24 UTC",
-        "score": 0,
-        "title": "Die größten Kryptowährungen nach Marktkapitalisierung: Bitcoin hält 55 Prozent eines geschrumpften Marktes – 1,7 Billionen Dollar und ein Minus von 41 Prozent seit Januar - AktienC",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOenR6UFlORnVMTk9UbGI5dDcwSE9sQTRndXB4UUFtN2Vmakt1ZGdTa1JLUTdJVWJ0RmxpM1haeW91b1lYekFNWHZmMHRIeVZLQm9maE9Ya01fVkJnTi0tb2N4anpTYVBaSDgteDhXSm02LThjQUJZSnZRdmROdHJjMWd1QkQ1ekVRR3lVbmQxaWEwS3c2aDQ2N3N6M24zcDkteUF2RlZ1VQ?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
         "published": "19.12. 20:37 UTC",
         "score": 0,
-        "title": "Bitcoin-Kurs erholt sich um 15%, 399 Millionen Dollar Shorts gelöscht - Bitcoin News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEMyQnBVSDVFVDJNTVFTWWJZTENEejVJYUJiZmY3RkM4ZnpINEhhRV84d0lNZlY1SVo0SEVjaWY0N1k4NWtsbk1JOThpajNPWWpKa0JVY2R5eEhoMnpOWUE3eklSZDhIV29pS3pnNlpreHdaTTV2LWE1UHNSeTBSb0pNX1doaHJpVEN1bUM5WDJ4dTc2UFh6SGVKRm1fQWFydVdHbVZtalFZMDVleXVrZA?oc=5"
-      },
-      {
-        "coins": [
-          "BTC",
-          "ETH",
-          "XRP"
-        ],
-        "published": "19.12. 16:23 UTC",
-        "score": 0,
-        "title": "Bitcoin, Ethereum, Ripple & Co.: Wie sich die Kryptokurse am Samstagnachmittag entwickeln - Finanzen.ch",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVlRFLXhlRkdqbGlvaWVZM3BDRmhwMlR3UGY0Z1NmclNDSlNHdlQwSG1aaGJfSzg1N3hyWDkwVlFwQ0NucHRKLU1Kcld2ZmduYVZCSzgzTUNXa0xCbVUtaGNBc2xLQVAwcGJHS2Z5eXFuYm1IcTdfN3E1WTl6WTd0VTE2VWVWV0Q5WmNmN0VEeTJDTTZ3d3ZUNlhWcFRvemM2YWNQVUR6SUZRODQ1cjZTSloxeGcwaXd3ZmFTdVZIcjd3Ml80cURfOHFSNlQtNnlyNDVYajJTZw?oc=5"
-      },
-      {
-        "coins": [
-          "ETH"
-        ],
-        "published": "19.12. 14:30 UTC",
-        "score": 0,
-        "title": "Ethereum Kurs 1.561 $: 9% Sprung führt Samstags-Krypto-Rallye - FinanceFeeds",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmFrWUs5SzgtdkMtX2hfNmVHTmdfT2VVZDRac0lQcG5VRzNIREptbHpZc1JfbjdhMUNKZktETERjQjBTd3c5c1A0d0dEendqaE1vZG9IZ1NibVJKNFotcVZ6TEJZQTVQRW9pcm8yX0s4X1lVdExDZUtsaGU5bXVpU0NvRmM2ZmY2Q3NpMktn?oc=5"
-      },
-      {
-        "coins": [
-          "BTC"
-        ],
-        "published": "19.12. 19:33 UTC",
-        "score": 1,
-        "title": "Bitcoin: Erholung unter Quantenvorbehalt - AktienCheck.de",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVEwxUjBfTGVDc3VacEFCbkpjdmhwa2xYb0dFelhmbEZ6ZUxrVGp1cWNrRVRsQnFWRjRJTGVXSTZYQ2hqbndfTlEyWHlqN25YR1FsTFB2LXRuYXZiMTFmX1IxVHI5aHFVT1RoZy1CZVdEY3h5NjBaODJn?oc=5"
-      },
-      {
-        "coins": [
-          "AVAX"
-        ],
-        "published": "19.12. 15:02 UTC",
-        "score": 0,
-        "title": "Avalanche verliert 96 Prozent: Kann AVAX je wieder 100 Dollar erreichen? - Newsbit.de",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2JPTkd5Z3FVYjZvVFVNTGhMNl91M1JqUG5uWHI0X2RnbDJJallPRVBRalc1TGljdUhqN1Y4ZEhLWGY5bWdmU3NyRV9IY3hGb2tCbmRaUEk5YVMtYkJmeEgzYVJHbnlWTngzdXVRTzhmamJRanE4N2pUMWkyaXdYT0VFeDM5N1dZM3RVQ1l0TUFLb0Rz?oc=5"
-      },
-      {
-        "coins": [
-          "XRP"
-        ],
-        "published": "19.12. 05:33 UTC",
-        "score": 0,
-        "title": "XRP verzeichnet laut CMC-Daten eine Bewegung von +4,33% bei Umsatz auf dem 1,10-Fachen des Medians - CoinMarketCap",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13cVZFa2R5NDZWY2FVN0xraVMzU2VVcjhoYmhyTFZTZkI3UjR5RWZRSEVaT003cFgtaERDSXQ3a2NZVWs2MXUxMWFza19URktsNXh1YmY2Y1FQTUw0aURkT0pHZEVwNEdNaFdjcVhtdHZ6aUJM?oc=5"
+        "title": "Tron-Gründer Sun warnt alle Besitzer von Trumps Krypto-Dollar USD1 - Bitcoin News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHBoVWpIUFZ6QXB5Qk84X1ZuT3ZfeHJOblljM3JVc1VSclJJb3ltSDR3eGNvbUhJMkZhd3dQaGxxT2dlUUJhb3h3UzZpVHdCN0xlV0ZfZXNDWnVXdDFEZjJTX1RZdnJ3YVhtUlIwTV9MaE5GQU9Ba0NwT2NPYnRHN2drVXBFQm1qdVVYOFl0Y2FWQXRuamNubWxsUnBGbjJYYXBIbU51ZFJfdUE?oc=5"
       }
     ],
     "news_by_coin": {
@@ -739,19 +735,19 @@
         "score": null
       },
       "AVAX": {
-        "count": 3,
+        "count": 2,
         "score": 0
       },
       "BTC": {
         "count": 33,
-        "score": -9
+        "score": -7
       },
       "DOGE": {
         "count": 0,
         "score": null
       },
       "ETH": {
-        "count": 9,
+        "count": 7,
         "score": -4
       },
       "LINK": {
@@ -759,20 +755,20 @@
         "score": null
       },
       "SOL": {
-        "count": 0,
-        "score": null
+        "count": 1,
+        "score": 0
       },
       "XRP": {
-        "count": 5,
+        "count": 4,
         "score": 0
       }
     },
     "news_error": null,
     "news_score": null,
     "peak": 200.41656915516032,
-    "price": 6.077,
-    "shares": 6.701150440675,
-    "symbol": "AVAX",
+    "price": 0.0,
+    "shares": 0.0,
+    "symbol": null,
     "trades": [
       {
         "amount": 20.0,
@@ -1017,6 +1013,13 @@
         "date": "2026-12-17",
         "price": 5.777,
         "side": "SIM_BUY",
+        "symbol": "AVAX"
+      },
+      {
+        "amount": 40.32,
+        "date": "2026-12-20",
+        "price": 6.017,
+        "side": "SIM_SELL",
         "symbol": "AVAX"
       }
     ]
